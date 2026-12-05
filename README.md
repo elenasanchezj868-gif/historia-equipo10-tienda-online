@@ -1,11 +1,9 @@
-# Redes sociales y sueño
+# Tienda de Ropaen Linea
 
-**Integrantes:** Ana Torres, Luis Paz
+**Integrantes:** Sofia Rivadeneira, Maria Sanchez
 
-**Pregunta:** ¿Quienes usan más redes duermen
-menos?
+**Pregunta:** ¿Cómo se comportan las ventas de una tienda de ropa online?
 
-**Hallazgo principal:** Sí, unos 15 minutos
-menos por cada hora más en redes.
+**Hallazgo principal**: Las ventas permiten identificar las preferencias de compra de los clientes.
 
-**Historia en Tableau:** [Ver historia](link)
+**Historia en Tableau:** https://public.tableau.com/app/profile/elena.sanchez4554/viz/Anlisisdeventasdeunatiendaderopaonline_/Historia4
